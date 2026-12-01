@@ -84,7 +84,7 @@ letmepost dedupes retries via [`Idempotency-Key`](/idempotency) — generate one
 </Step>
 
 <Step title="Handle errors with the new envelope">
-Every letmepost failure carries `code`, `message`, `rule`, `remediation`, `platformResponse`, `platformVersion`, and `requestId`. Branch on `code` and `rule`, not message text — they're stable. The raw upstream response is attached when the platform rejected the call, so you don't lose information when something goes wrong. See [errors](/errors) for the eleven codes and [preflight](/preflight) for the rule catalog.
+Every letmepost failure carries `code`, `message`, `rule`, `remediation`, `platformResponse`, `platformVersion`, and `requestId`. Branch on `code` and `rule`, not message text — they're stable. The raw upstream response is attached when the platform rejected the call, so you don't lose information when something goes wrong. See [errors](/errors) for the thirteen codes and [preflight](/preflight) for the rule catalog.
 </Step>
 
 <Step title="Verify with one parallel post">
