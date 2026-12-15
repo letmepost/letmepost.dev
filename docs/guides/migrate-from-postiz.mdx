@@ -95,7 +95,7 @@ letmepost dedupes retries via [`Idempotency-Key`](/idempotency) — generate one
 </Step>
 
 <Step title="Handle errors with the new envelope">
-Postiz surfaces provider errors mostly as messages in the UI. letmepost returns a structured envelope on every failure with `code`, `message`, `rule`, `remediation`, `platformResponse`, `platformVersion`, and `requestId`. Branch on `code` and `rule`, not message text. See [errors](/errors) for the eleven codes and [preflight](/preflight) for the rule catalog.
+Postiz surfaces provider errors mostly as messages in the UI. letmepost returns a structured envelope on every failure with `code`, `message`, `rule`, `remediation`, `platformResponse`, `platformVersion`, and `requestId`. Branch on `code` and `rule`, not message text. See [errors](/errors) for the thirteen codes and [preflight](/preflight) for the rule catalog.
 </Step>
 
 <Step title="Verify with one parallel post">
