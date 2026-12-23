@@ -45,7 +45,7 @@ You get `202 Accepted` instead of `200 OK`:
 }
 ```
 
-Save `results[].postId` per target. To check what happened later, fetch [`GET /v1/posts/:id`](/api-reference/#get-/v1/posts/:id) for any of them — each returns the full attempt history once its job has run.
+Save `results[].postId` per target. To check what happened later, fetch [`GET /v1/posts/:id`](/api-reference/posts/fetch-a-single-post-with-its-publish-attempts) for any of them — each returns the full attempt history once its job has run.
 
 ## Constraints
 
@@ -140,9 +140,9 @@ The BullMQ job is removed and the row transitions to `status: "canceled"`. A `po
 
 ## See also
 
-- [`POST /v1/posts` reference](/api-reference/#post-/v1/posts)
-- [`PATCH /v1/posts/{id}` reference](/api-reference/#patch-/v1/posts/{id})
-- [`DELETE /v1/posts/{id}` reference](/api-reference/#delete-/v1/posts/{id})
+- [`POST /v1/posts` reference](/api-reference/posts/publish-or-schedule-a-multi-target-post)
+- [`PATCH /v1/posts/{id}` reference](/api-reference/posts/reschedule-a-queued-post)
+- [`DELETE /v1/posts/{id}` reference](/api-reference/posts/cancel-a-queued-scheduled-post)
 - [Idempotency](/idempotency)
 - [`post.queued` webhook](/webhooks/post-queued)
 - [`post.rescheduled` webhook](/webhooks/post-rescheduled)

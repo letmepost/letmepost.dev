@@ -336,5 +336,11 @@
   },
   "search": {
     "prompt": "Search docs..."
-  }
+  },
+  "redirects": [
+    {
+      "source": "/scheduled-posts",
+      "destination": "/guides/schedule-post"
+    }
+  ]
 }
